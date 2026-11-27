@@ -13,6 +13,16 @@
   {
     "region": "kanto",
     "location": [
+      "kanto-route-26",
+      "kanto-route-27",
+      "kanto-route-28",
+    ],
+    "versionGroups": ["red-blue", "yellow"],
+    "reason": "Connect Kanto to Johto"
+  },
+  {
+    "region": "kanto",
+    "location": [
       "monean-chamber",
       "liptoo-chamber",
       "weepth-chamber",
@@ -55,7 +65,7 @@
       "navel-rock",
     ],
     "reason": "Part of Sevii Islands - Gen 3",
-    "versionGroups": ["heartgold-soulsilver"],
+    "versionGroups": ["red-blue", "yellow", "heartgold-soulsilver"],
     "reappearsIn": ["firered-leafgreen"],
   },
   {

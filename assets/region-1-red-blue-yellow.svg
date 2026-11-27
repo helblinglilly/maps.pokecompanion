@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg width="100%" height="100%" viewBox="0 0 6000 4500" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
-    <g id="Mask" transform="matrix(1,0,0,1,-140.809,161.282)">
+    <g id="Mask" transform="matrix(1,0,0,1,-140.809,-9.22095)">
         <rect x="-163.089" y="-161.282" width="6607.8" height="4841.01" style="fill:rgb(11,13,14);fill-opacity:0.22;"/>
     </g>
     <g id="Routes">
-        <g id="kanto-route-2" transform="matrix(3.40784e-17,0.556543,-1.37083,8.39388e-17,4062.13,-512.862)">
-            <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
-        </g>
-        <g id="kanto-route-21" serif:id="kanto-route-2" transform="matrix(0.419476,-6.16298e-33,0,1.37083,635.824,-1197.91)">
-            <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
-        </g>
         <g id="kanto-route-1" transform="matrix(1.71466e-17,0.280025,-1.37118,8.39607e-17,4062.69,1623.1)">
             <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
         </g>
-        <g id="kanto-route-4" transform="matrix(0.696704,-2.69318e-16,3.05915e-16,-1.37118,299.39,3079.24)">
+        <g id="kanto-route-2" transform="matrix(3.40784e-17,0.556543,-1.37083,8.39388e-17,4062.13,-512.862)">
             <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
         </g>
-        <g id="kanto-route-41" serif:id="kanto-route-4" transform="matrix(0.696704,-2.64897e-16,2.78526e-16,-1.41953,1592.47,2639.59)">
+        <g id="kanto-route-3" transform="matrix(0.419476,-6.16298e-33,0,1.37083,635.824,-1197.91)">
+            <path d="M4925.38,1559.89L4925.38,1745.87L3069.38,1745.87L3069.38,1559.89L4317.42,1559.89L4317.42,1373.8L5226.37,1373.8L5226.37,1559.89L4925.38,1559.89Z" style="fill:rgb(248,232,248);"/>
+        </g>
+        <g id="kanto-route-4" transform="matrix(0.486401,-1.5017e-16,-2.09225e-17,-1.37118,1335.21,3079.24)">
             <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
         </g>
-        <g id="kanto-route-42" serif:id="kanto-route-4" transform="matrix(0.137405,1.79843e-16,-1.38281e-15,-2.81765,3309.17,5080.55)">
+        <g id="kanto-route-25" transform="matrix(0.696704,-2.64897e-16,2.78526e-16,-1.41953,1592.47,2639.59)">
+            <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
+        </g>
+        <g id="kanto-route-24" transform="matrix(0.137405,1.89941e-16,-3.44784e-15,-1.39813,3309.17,2866.25)">
             <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
         </g>
         <g id="kanto-route-5" transform="matrix(0.000739532,0.271042,-1.37118,8.32604e-17,6121.19,108.424)">
@@ -38,17 +38,38 @@
         <g id="kanto-route-8" transform="matrix(-0.413026,-5.05811e-17,1.68123e-16,-1.37283,6020.26,3839.89)">
             <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
         </g>
-        <g id="kanto-route-9" transform="matrix(0.550431,-1.26758e-32,1.67745e-32,1.37118,2296.46,-1453.56)">
+        <g id="kanto-route-9" transform="matrix(0.413026,-1.26758e-32,1.25871e-32,1.37118,2718.21,-1453.56)">
             <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
         </g>
-        <g id="kanto-route-91" serif:id="kanto-route-9" transform="matrix(2.48344e-17,0.405576,-1.37118,8.39607e-17,7146.43,-559.534)">
-            <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
-        </g>
-        <g id="kanto-route-10" transform="matrix(2.59715e-17,0.424146,-1.34417,8.23068e-17,7104.3,391.237)">
+        <g id="kanto-route-10" transform="matrix(2.48344e-17,0.405576,-1.37118,8.39607e-17,7146.43,-559.534)">
             <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
         </g>
         <g id="kanto-routes-11-12-13-14-15" transform="matrix(2.59715e-17,0.424146,-1.34417,8.23068e-17,7104.3,1178.93)">
             <path d="M6074.18,2130.18L6074.18,2697.56L5472.93,2697.56L5472.93,2319.91L4264.06,2319.91L4264.06,2130.18L4271.38,2130.18L4271.38,1745.87L3670.64,1745.87L3670.64,2321.02L3069.43,2321.02L3069.43,1745.87L3069.38,1745.87L3069.38,1559.89L4860.8,1562.96L4860.8,2130.18L6074.18,2130.18Z" style="fill:rgb(248,232,248);"/>
+        </g>
+        <g id="kanto-route-11" transform="matrix(-0.413026,-5.05811e-17,1.68123e-16,-1.37283,6020.26,4879.39)">
+            <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
+        </g>
+        <g id="kanto-route-12" transform="matrix(-1.28712e-16,0.700676,-1.37283,-2.52184e-16,7149,-457.537)">
+            <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
+        </g>
+        <g id="kanto-route-13" transform="matrix(0.550431,1.60348e-17,-2.46802e-17,1.37283,2296.46,848.92)">
+            <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
+        </g>
+        <g id="kanto-route-16" transform="matrix(0.416821,1.60348e-17,-1.86894e-17,1.37283,905.156,-698.045)">
+            <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
+        </g>
+        <g id="kanto-route-17" transform="matrix(7.54595e-17,-0.97048,1.37283,1.27576e-16,43.0834,6478.72)">
+            <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
+        </g>
+        <g id="kanto-route-18" transform="matrix(0.559225,1.60348e-17,-2.50744e-17,1.37283,468.592,1358.49)">
+            <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);fill-opacity:0.8;"/>
+        </g>
+        <g id="kanto-route-14" transform="matrix(3.28464e-17,-0.274555,1.37283,9.63718e-17,1846.14,4597.99)">
+            <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
+        </g>
+        <g id="kanto-route-15" transform="matrix(0.274555,1.60348e-17,-1.23105e-17,1.37283,2633.66,1358.49)">
+            <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
         </g>
         <g id="kanto-sea-route-21" transform="matrix(1.66845e-16,-0.415921,-1.36843,-1.55917e-16,4057.95,5305.92)">
             <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
@@ -56,12 +77,21 @@
         <g id="kanto-sea-routes-19-20" transform="matrix(-0.810319,-1.927e-16,-4.67014e-16,1.37118,5914.49,1890.41)">
             <path d="M3321.16,1559.89L3321.16,1360.04L3006.45,1360.04L3006.45,1745.87L4925.38,1745.87L4925.38,1559.89L3321.16,1559.89Z" style="fill:rgb(248,232,248);"/>
         </g>
-        <g id="kanto-route-22" transform="matrix(0.277986,0,0,1.37106,300.045,84.2195)">
+        <g id="kanto-sea-route-19" transform="matrix(1.74859e-16,-0.285048,-1.36843,-8.04908e-17,5610.97,5159.25)">
+            <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
+        </g>
+        <g id="kanto-sea-route-20" transform="matrix(0.699625,2.77993e-16,5.70802e-16,-1.36843,-224.06,6418.92)">
+            <rect x="3069.38" y="1559.89" width="1856" height="185.988" style="fill:rgb(248,232,248);"/>
+        </g>
+        <g id="kanto-route-23" transform="matrix(0.277986,0,0,1.37106,300.045,84.2195)">
             <path d="M3996.48,1563.83L4922.14,1563.83L4922.14,1749.3L3074.49,1749.3L3079.08,619.148L3996.48,619.148L3996.48,1563.83Z" style="fill:rgb(248,232,248);"/>
+        </g>
+        <g id="kanto-route-22" transform="matrix(0.277986,0,0,1.37106,300.045,84.2195)">
+            <path d="M3996.48,1563.83L4922.14,1563.83L4922.14,1749.3L3074.49,1749.3L3079.08,1562.73L3996.48,1563.83Z" style="fill:rgb(248,232,248);"/>
         </g>
     </g>
     <g id="Cities">
-        <g id="help" transform="matrix(1,0,0,1,-140.809,161.282)">
+        <g id="indigo-plateau_kanto-pokemon-league" transform="matrix(1,0,0,1,-140.809,161.282)">
             <g transform="matrix(2.00915,0,0,1.97875,-1435.21,-629.345)">
                 <rect x="1359.78" y="579.228" width="126.931" height="128.881" style="fill:rgb(248,232,248);"/>
                 <path d="M1486.71,579.228L1486.71,708.11L1359.78,708.11L1359.78,579.228L1486.71,579.228ZM1468.74,597.478L1377.76,597.478L1377.76,689.86L1468.74,689.86L1468.74,597.478Z" style="fill:rgb(24,16,16);"/>
@@ -111,7 +141,7 @@
                 <path d="M1486.71,579.228L1486.71,708.11L1359.78,708.11L1359.78,579.228L1486.71,579.228ZM1451.46,615.029L1395.04,615.029L1395.04,672.309L1451.46,672.309L1451.46,615.029Z" style="fill:rgb(99,181,255);"/>
             </g>
         </g>
-        <g id="fuchsia-city" transform="matrix(1,0,0,1,1926.48,2983.45)">
+        <g id="fuchsia-city_kanto-safari-zone" transform="matrix(1,0,0,1,1926.48,2983.45)">
             <g transform="matrix(2.00915,0,0,1.97875,-1435.21,-629.345)">
                 <rect x="1359.78" y="579.228" width="126.931" height="128.881" style="fill:rgb(248,232,248);"/>
                 <path d="M1486.71,579.228L1486.71,708.11L1359.78,708.11L1359.78,579.228L1486.71,579.228ZM1468.74,597.478L1377.76,597.478L1377.76,689.86L1468.74,689.86L1468.74,597.478Z" style="fill:rgb(24,16,16);"/>
@@ -121,7 +151,7 @@
                 <path d="M1486.71,579.228L1486.71,708.11L1359.78,708.11L1359.78,579.228L1486.71,579.228ZM1451.46,615.029L1395.04,615.029L1395.04,672.309L1451.46,672.309L1451.46,615.029Z" style="fill:rgb(99,181,255);"/>
             </g>
         </g>
-        <g id="cerulean-city" transform="matrix(1,0,0,1,2434.12,168.531)">
+        <g id="cerulean-city_cerulean-cave" transform="matrix(1,0,0,1,2434.12,168.531)">
             <g transform="matrix(2.00915,0,0,1.97875,-1435.21,-629.345)">
                 <rect x="1359.78" y="579.228" width="126.931" height="128.881" style="fill:rgb(248,232,248);"/>
                 <path d="M1486.71,579.228L1486.71,708.11L1359.78,708.11L1359.78,579.228L1486.71,579.228ZM1468.74,597.478L1377.76,597.478L1377.76,689.86L1468.74,689.86L1468.74,597.478Z" style="fill:rgb(24,16,16);"/>
@@ -131,7 +161,7 @@
                 <path d="M1486.71,579.228L1486.71,708.11L1359.78,708.11L1359.78,579.228L1486.71,579.228ZM1451.46,615.029L1395.04,615.029L1395.04,672.309L1451.46,672.309L1451.46,615.029Z" style="fill:rgb(99,181,255);"/>
             </g>
         </g>
-        <g id="lavender-town" transform="matrix(1,0,0,1,3455.72,921.279)">
+        <g id="lavender-town_pokemon-tower" transform="matrix(1,0,0,1,3455.72,921.279)">
             <g transform="matrix(2.00915,0,0,1.97875,-1435.21,-629.345)">
                 <rect x="1359.78" y="579.228" width="126.931" height="128.881" style="fill:rgb(248,232,248);"/>
                 <path d="M1486.71,579.228L1486.71,708.11L1359.78,708.11L1359.78,579.228L1486.71,579.228ZM1468.74,597.478L1377.76,597.478L1377.76,689.86L1468.74,689.86L1468.74,597.478Z" style="fill:rgb(24,16,16);"/>
@@ -176,13 +206,13 @@
         <g id="seafoam-islands" transform="matrix(1,0,0,1,-843.573,2495.37)">
             <path d="M3498.45,1652.88C3498.45,1704.2 3456.78,1745.87 3405.46,1745.87C3354.13,1745.87 3312.46,1704.2 3312.46,1652.88C3312.46,1601.56 3354.13,1559.89 3405.46,1559.89C3456.78,1559.89 3498.45,1601.56 3498.45,1652.88Z" style="fill:rgb(114,203,145);stroke:black;stroke-width:60px;"/>
         </g>
-        <g id="viridian-forest" transform="matrix(1,0,0,1,-1609.61,-323.344)">
+        <g id="viridian-forest_digletts-cave" transform="matrix(1,0,0,1,-1609.61,-323.344)">
             <path d="M3498.45,1652.88C3498.45,1704.2 3456.78,1745.87 3405.46,1745.87C3354.13,1745.87 3312.46,1704.2 3312.46,1652.88C3312.46,1601.56 3354.13,1559.89 3405.46,1559.89C3456.78,1559.89 3498.45,1601.56 3498.45,1652.88Z" style="fill:rgb(114,203,145);stroke:black;stroke-width:60px;"/>
         </g>
-        <g id="viridian-forest1" serif:id="viridian-forest" transform="matrix(1,0,0,1,-2129.54,-401.228)">
+        <g id="kanto-victory-road-1_kanto-victory-road-2" transform="matrix(1,0,0,1,-2122.43,-398.176)">
             <path d="M3498.45,1652.88C3498.45,1704.2 3456.78,1745.87 3405.46,1745.87C3354.13,1745.87 3312.46,1704.2 3312.46,1652.88C3312.46,1601.56 3354.13,1559.89 3405.46,1559.89C3456.78,1559.89 3498.45,1601.56 3498.45,1652.88Z" style="fill:rgb(114,203,145);stroke:black;stroke-width:60px;"/>
         </g>
-        <g id="rock-tunnel" transform="matrix(1,0,0,1,1481.02,-587.216)">
+        <g id="rock-tunnel_kanto-power-plant" transform="matrix(1,0,0,1,1481.02,-587.216)">
             <path d="M3498.45,1652.88C3498.45,1704.2 3456.78,1745.87 3405.46,1745.87C3354.13,1745.87 3312.46,1704.2 3312.46,1652.88C3312.46,1601.56 3354.13,1559.89 3405.46,1559.89C3456.78,1559.89 3498.45,1601.56 3498.45,1652.88Z" style="fill:rgb(114,203,145);stroke:black;stroke-width:60px;"/>
         </g>
         <g id="mt-moon" transform="matrix(1,0,0,1,-577.295,-842.789)">
