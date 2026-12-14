@@ -207,5 +207,41 @@
     "reason": "Misc reasons for being removed",
     "versionGroups": ["black-2-white-2"],
     "reappearsIn": ["black-white"]
+  },
+  {
+    "region": "kalos",
+    "location": [
+      "dendemille-gate",
+      "couriway-gate",
+      "ambrette-gate",
+      "lumiose-gate",
+      "shalour-gate",
+      "coumarine-gate",
+      "laverre-gate",
+      "anistar-gate",
+      "snowbelle-gate",
+      "pokemon-league-gate"
+    ],
+    "reason": "Town gates",
+    "versionGroups": ["x-y"]
+  },
+  {
+    "region": "kalos",
+    "location": [
+      "roaming-kalos",
+    ],
+    "reason": "Roaming",
+    "versionGroups": ["x-y"]
+  },
+  {
+    "region": "kalos",
+    "location": [
+      "blazing-chamber",
+      "flood-chamber",
+      "ironworks-chamber",
+      "dragonmark-chamber",
+    ],
+    "reason": "Locations in the Pokemon League",
+    "versionGroups": ["x-y"]
   }
 ]
