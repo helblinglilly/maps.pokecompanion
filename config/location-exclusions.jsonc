@@ -99,6 +99,29 @@
     "versionGroups": ["heartgold-soulsilver"]
   },
   {
+    "region": "hoenn",
+    "location": [
+      // Mirage spots can appear anywhere
+      "mirage-spot-island",
+      "mirage-spot-forest",
+      "mirage-spot-cave",
+      "mirage-spot-mountain",
+      // Random encounters when flying
+      "soaring-in-the-sky",
+      // Marked as unknown
+      "secret-base",
+      // Roaming
+      "roaming-hoenn",
+      // Marked as unknown
+      "faraway-island",
+      // Not mapping every shop in the map
+      "hoenn-pokemart",
+      "hoenn-pokecenter",
+    ],
+    "reason": "Unmarked locations",
+    "versionGroups": ["omega-ruby-alpha-sapphire"]
+  },
+  {
     "region": "unova",
     "location": ["unova-mystery-zone"],
     "reason": "Placeholder for events",
