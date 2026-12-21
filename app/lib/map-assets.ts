@@ -22,6 +22,9 @@ export const mapAssets: Record<number, Record<string, string>> = {
   6: {
     "x-y": "region-6-x-y.svg",
   },
+  8: {
+    "sword-shield": "region-8-sword-shield.svg",
+  },
 };
 
 export interface CatalogRegion {

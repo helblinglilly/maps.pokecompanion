@@ -43,29 +43,33 @@ API failures fail CI rather than publishing misleading scores. Low scores are in
 | kanto | gold-silver | **Missing map** | ![gold-silver completeness](https://maps.pokecompanion.com/completeness/kanto-gold-silver.svg) |
 | kanto | crystal | **Missing map** | ![crystal completeness](https://maps.pokecompanion.com/completeness/kanto-crystal.svg) |
 | kanto | firered-leafgreen | [region-1-firered-leafgreen.svg](assets/region-1-firered-leafgreen.svg) | ![firered-leafgreen completeness](https://maps.pokecompanion.com/completeness/kanto-firered-leafgreen.svg) |
-| kanto | heartgold-soulsilver |[region-1-heartgold-soulsilver.svg](assets/region-1-heartgold-soulsilver.svg) | ![heartgold-soulsilver completeness](https://maps.pokecompanion.com/completeness/kanto-heartgold-soulsilver.svg) |
+| kanto | heartgold-soulsilver | [region-1-heartgold-soulsilver.svg](assets/region-1-heartgold-soulsilver.svg) | ![heartgold-soulsilver completeness](https://maps.pokecompanion.com/completeness/kanto-heartgold-soulsilver.svg) |
 | kanto | lets-go-pikachu-lets-go-eevee | **Missing map** | ![lets-go-pikachu-lets-go-eevee completeness](https://maps.pokecompanion.com/completeness/kanto-lets-go-pikachu-lets-go-eevee.svg) |
 | johto | gold-silver | **Missing map** | ![gold-silver completeness](https://maps.pokecompanion.com/completeness/johto-gold-silver.svg) |
 | johto | crystal | **Missing map** | ![crystal completeness](https://maps.pokecompanion.com/completeness/johto-crystal.svg) |
 | johto | heartgold-soulsilver | [region-2-heartgold-soulsilver.svg](assets/region-2-heartgold-soulsilver.svg) | ![heartgold-soulsilver completeness](https://maps.pokecompanion.com/completeness/johto-heartgold-soulsilver.svg) |
 | hoenn | ruby-sapphire | **Missing map** | ![ruby-sapphire completeness](https://maps.pokecompanion.com/completeness/hoenn-ruby-sapphire.svg) |
 | hoenn | emerald | **Missing map** | ![emerald completeness](https://maps.pokecompanion.com/completeness/hoenn-emerald.svg) |
-| hoenn | omega-ruby-alpha-sapphire | **Missing map** | ![omega-ruby-alpha-sapphire completeness](https://maps.pokecompanion.com/completeness/hoenn-omega-ruby-alpha-sapphire.svg) |
+| hoenn | omega-ruby-alpha-sapphire | [region-3-omega-ruby-alpha-sapphire.svg](assets/region-3-omega-ruby-alpha-sapphire.svg) | ![omega-ruby-alpha-sapphire completeness](https://maps.pokecompanion.com/completeness/hoenn-omega-ruby-alpha-sapphire.svg) |
 | sinnoh | diamond-pearl | **Missing map** | ![diamond-pearl completeness](https://maps.pokecompanion.com/completeness/sinnoh-diamond-pearl.svg) |
 | sinnoh | platinum | **Missing map** | ![platinum completeness](https://maps.pokecompanion.com/completeness/sinnoh-platinum.svg) |
-| sinnoh | brilliant-diamond-shining-pearl | [region-4-brilliant-diamond-shining-pearl.svg](assets/region-4-brilliant-diamond-shining-pearl.svg)| ![brilliant-diamond-shining-pearl completeness](https://maps.pokecompanion.com/completeness/sinnoh-brilliant-diamond-shining-pearl.svg) |
-| unova | black-white |  [region-5-black-white.svg](assets/region-5-black-white.svg) | ![black-white completeness](https://maps.pokecompanion.com/completeness/unova-black-white.svg) |
+| sinnoh | brilliant-diamond-shining-pearl | [region-4-brilliant-diamond-shining-pearl.svg](assets/region-4-brilliant-diamond-shining-pearl.svg) | ![brilliant-diamond-shining-pearl completeness](https://maps.pokecompanion.com/completeness/sinnoh-brilliant-diamond-shining-pearl.svg) |
+| unova | black-white | [region-5-black-white.svg](assets/region-5-black-white.svg) | ![black-white completeness](https://maps.pokecompanion.com/completeness/unova-black-white.svg) |
 | unova | black-2-white-2 | [region-5-black-2-white-2.svg](assets/region-5-black-2-white-2.svg) | ![black-2-white-2 completeness](https://maps.pokecompanion.com/completeness/unova-black-2-white-2.svg) |
 | kalos | x-y | [region-6-x-y.svg](assets/region-6-x-y.svg) | ![x-y completeness](https://maps.pokecompanion.com/completeness/kalos-x-y.svg) |
+| kalos | legends-za | **Missing map** | ![legends-za completeness](https://maps.pokecompanion.com/completeness/kalos-legends-za.svg) |
+| kalos | mega-dimension | **Missing map** | ![mega-dimension completeness](https://maps.pokecompanion.com/completeness/kalos-mega-dimension.svg) |
 | alola | sun-moon | **Missing map** | ![sun-moon completeness](https://maps.pokecompanion.com/completeness/alola-sun-moon.svg) |
 | alola | ultra-sun-ultra-moon | **Missing map** | ![ultra-sun-ultra-moon completeness](https://maps.pokecompanion.com/completeness/alola-ultra-sun-ultra-moon.svg) |
-| galar | sword-shield | **Missing map** | ![sword-shield completeness](https://maps.pokecompanion.com/completeness/galar-sword-shield.svg) |
+| galar | sword-shield | [region-8-sword-shield.svg](assets/region-8-sword-shield.svg) | ![sword-shield completeness](https://maps.pokecompanion.com/completeness/galar-sword-shield.svg) |
 | galar | the-isle-of-armor | **Missing map** | ![the-isle-of-armor completeness](https://maps.pokecompanion.com/completeness/galar-the-isle-of-armor.svg) |
 | galar | the-crown-tundra | **Missing map** | ![the-crown-tundra completeness](https://maps.pokecompanion.com/completeness/galar-the-crown-tundra.svg) |
 | hisui | legends-arceus | **Missing map** | ![legends-arceus completeness](https://maps.pokecompanion.com/completeness/hisui-legends-arceus.svg) |
 | paldea | scarlet-violet | **Missing map** | ![scarlet-violet completeness](https://maps.pokecompanion.com/completeness/paldea-scarlet-violet.svg) |
 | paldea | the-teal-mask | **Missing map** | ![the-teal-mask completeness](https://maps.pokecompanion.com/completeness/paldea-the-teal-mask.svg) |
 | paldea | the-indigo-disk | **Missing map** | ![the-indigo-disk completeness](https://maps.pokecompanion.com/completeness/paldea-the-indigo-disk.svg) |
+| orre | colosseum | **Missing map** | ![colosseum completeness](https://maps.pokecompanion.com/completeness/orre-colosseum.svg) |
+| orre | xd | **Missing map** | ![xd completeness](https://maps.pokecompanion.com/completeness/orre-xd.svg) |
 
 <!-- completeness:end -->
 
