@@ -122,6 +122,27 @@
     "versionGroups": ["omega-ruby-alpha-sapphire"]
   },
   {
+    "region": "sinnoh",
+    "location": [
+      "battle-hall",
+      "distortion-world",
+      "iceberg-ruins",
+      "sinnoh-global-terminal"
+    ],
+    "reason": "Only exist in DS games",
+    "versionGroups": ["brilliant-diamond-shining-pearl"]
+  },
+  {
+    "region": "sinnoh",
+    "location": [
+      "sinnoh-pokemart",
+      "roaming-sinnoh",
+      "oreburgh-gate"
+    ],
+    "reason": "Unmappable locations",
+    "versionGroups": ["diamond-pearl", "platinum", "brilliant-diamond-shining-pearl"]
+  },
+  {
     "region": "unova",
     "location": ["unova-mystery-zone"],
     "reason": "Placeholder for events",
