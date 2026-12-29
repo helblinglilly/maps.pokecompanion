@@ -44,7 +44,7 @@ API failures fail CI rather than publishing misleading scores. Low scores are in
 | kanto | crystal | [region-1-crystal.svg](assets/region-1-crystal.svg) | ![crystal completeness](https://maps.pokecompanion.com/completeness/kanto-crystal.svg) |
 | kanto | firered-leafgreen | [region-1-firered-leafgreen.svg](assets/region-1-firered-leafgreen.svg) | ![firered-leafgreen completeness](https://maps.pokecompanion.com/completeness/kanto-firered-leafgreen.svg) |
 | kanto | heartgold-soulsilver | [region-1-heartgold-soulsilver.svg](assets/region-1-heartgold-soulsilver.svg) | ![heartgold-soulsilver completeness](https://maps.pokecompanion.com/completeness/kanto-heartgold-soulsilver.svg) |
-| kanto | lets-go-pikachu-lets-go-eevee | **Missing map** | ![lets-go-pikachu-lets-go-eevee completeness](https://maps.pokecompanion.com/completeness/kanto-lets-go-pikachu-lets-go-eevee.svg) |
+| kanto | lets-go-pikachu-lets-go-eevee | [region-1-lets-go-pikachu-lets-go-eevee.svg](assets/region-1-lets-go-pikachu-lets-go-eevee.svg) | ![lets-go-pikachu-lets-go-eevee completeness](https://maps.pokecompanion.com/completeness/kanto-lets-go-pikachu-lets-go-eevee.svg) |
 | johto | gold-silver | **Missing map** | ![gold-silver completeness](https://maps.pokecompanion.com/completeness/johto-gold-silver.svg) |
 | johto | crystal | **Missing map** | ![crystal completeness](https://maps.pokecompanion.com/completeness/johto-crystal.svg) |
 | johto | heartgold-soulsilver | [region-2-heartgold-soulsilver.svg](assets/region-2-heartgold-soulsilver.svg) | ![heartgold-soulsilver completeness](https://maps.pokecompanion.com/completeness/johto-heartgold-soulsilver.svg) |

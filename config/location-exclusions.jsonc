@@ -7,7 +7,15 @@
       "kanto-pokecenter",
       "kanto-underground-path",
     ],
-    "versionGroups": ["red-blue", "yellow", "gold-silver", "crystal", "firered-leafgreen", "heartgold-soulsilver"],
+    "versionGroups": [
+      "red-blue",
+      "yellow",
+      "gold-silver",
+      "crystal",
+      "firered-leafgreen",
+      "heartgold-soulsilver",
+      "lets-go-pikachu-lets-go-eevee"
+    ],
     "reason": "Placeholder for non-fixed locations"
   },
   {
@@ -15,7 +23,10 @@
     "location": [
       "kanto-route-23",
     ],
-    "versionGroups": ["gold-silver", "crystal"],
+    "versionGroups": [
+      "gold-silver",
+      "crystal"
+    ],
     "reason": "Do not exist"
   },
   {
@@ -25,7 +36,12 @@
       "kanto-route-27",
       "kanto-route-28",
     ],
-    "versionGroups": ["red-blue", "yellow", "firered-leafgreen"],
+    "versionGroups": [
+      "red-blue",
+      "yellow",
+      "firered-leafgreen",
+      "lets-go-pikachu-lets-go-eevee"
+    ],
     "reason": "Connect Kanto to Johto"
   },
   {
@@ -73,7 +89,14 @@
       "navel-rock",
     ],
     "reason": "Part of Sevii Islands - Gen 3",
-    "versionGroups": ["red-blue", "yellow", "gold-silver", "crystal", "heartgold-soulsilver"],
+    "versionGroups": [
+      "red-blue",
+      "yellow",
+      "gold-silver",
+      "crystal",
+      "heartgold-soulsilver",
+      "lets-go-pikachu-lets-go-eevee"
+    ],
     "reappearsIn": ["firered-leafgreen"],
   },
   {
