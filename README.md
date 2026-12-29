@@ -40,8 +40,8 @@ API failures fail CI rather than publishing misleading scores. Low scores are in
 | --- | --- | --- | --- |
 | kanto | red-blue | [region-1-red-blue-yellow.svg](assets/region-1-red-blue-yellow.svg) | ![red-blue completeness](https://maps.pokecompanion.com/completeness/kanto-red-blue.svg) |
 | kanto | yellow | [region-1-red-blue-yellow.svg](assets/region-1-red-blue-yellow.svg) | ![yellow completeness](https://maps.pokecompanion.com/completeness/kanto-yellow.svg) |
-| kanto | gold-silver | **Missing map** | ![gold-silver completeness](https://maps.pokecompanion.com/completeness/kanto-gold-silver.svg) |
-| kanto | crystal | **Missing map** | ![crystal completeness](https://maps.pokecompanion.com/completeness/kanto-crystal.svg) |
+| kanto | gold-silver | [region-1-gold-silver.svg](assets/region-1-gold-silver.svg) | ![gold-silver completeness](https://maps.pokecompanion.com/completeness/kanto-gold-silver.svg) |
+| kanto | crystal | [region-1-crystal.svg](assets/region-1-crystal.svg) | ![crystal completeness](https://maps.pokecompanion.com/completeness/kanto-crystal.svg) |
 | kanto | firered-leafgreen | [region-1-firered-leafgreen.svg](assets/region-1-firered-leafgreen.svg) | ![firered-leafgreen completeness](https://maps.pokecompanion.com/completeness/kanto-firered-leafgreen.svg) |
 | kanto | heartgold-soulsilver | [region-1-heartgold-soulsilver.svg](assets/region-1-heartgold-soulsilver.svg) | ![heartgold-soulsilver completeness](https://maps.pokecompanion.com/completeness/kanto-heartgold-soulsilver.svg) |
 | kanto | lets-go-pikachu-lets-go-eevee | **Missing map** | ![lets-go-pikachu-lets-go-eevee completeness](https://maps.pokecompanion.com/completeness/kanto-lets-go-pikachu-lets-go-eevee.svg) |

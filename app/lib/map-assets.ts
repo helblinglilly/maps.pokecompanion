@@ -3,6 +3,8 @@ export const mapAssets: Record<number, Record<string, string>> = {
   1: {
     "red-blue": "region-1-red-blue-yellow.svg",
     yellow: "region-1-red-blue-yellow.svg",
+    "gold-silver": "region-1-gold-silver.svg",
+    crystal: "region-1-crystal.svg",
     "firered-leafgreen": "region-1-firered-leafgreen.svg",
     "heartgold-soulsilver": "region-1-heartgold-soulsilver.svg",
   },
