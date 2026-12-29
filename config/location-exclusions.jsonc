@@ -17,7 +17,7 @@
       "kanto-route-27",
       "kanto-route-28",
     ],
-    "versionGroups": ["red-blue", "yellow"],
+    "versionGroups": ["red-blue", "yellow", "firered-leafgreen"],
     "reason": "Connect Kanto to Johto"
   },
   {
