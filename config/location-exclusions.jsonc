@@ -7,7 +7,7 @@
       "kanto-pokecenter",
       "kanto-underground-path",
     ],
-    "versionGroups": ["red-blue", "yellow", "gold-silver", "crystal", "heartgold-soulsilver"],
+    "versionGroups": ["red-blue", "yellow", "gold-silver", "crystal", "firered-leafgreen", "heartgold-soulsilver"],
     "reason": "Placeholder for non-fixed locations"
   },
   {
