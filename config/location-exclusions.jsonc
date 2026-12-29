@@ -13,6 +13,14 @@
   {
     "region": "kanto",
     "location": [
+      "kanto-route-23",
+    ],
+    "versionGroups": ["gold-silver", "crystal"],
+    "reason": "Do not exist"
+  },
+  {
+    "region": "kanto",
+    "location": [
       "kanto-route-26",
       "kanto-route-27",
       "kanto-route-28",
